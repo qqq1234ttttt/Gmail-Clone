@@ -1,6 +1,3 @@
-# Gmail Generator - Termux Version
-# Save as: gmail_gen.py
-
 import os
 
 def generate_emails():
@@ -14,9 +11,9 @@ def generate_emails():
 
     tag = input("Enter Tag (example: myanmar): ").strip()
 
-    amount = int(input("How many emails to generate: "))
+    amount = int(input("How many Gmail to generate: "))
 
-    output_file = "generated_emails.txt"
+    output_file = "KyawMinTun_Gmail.txt"
 
     generated = []
 
@@ -34,8 +31,7 @@ def generate_emails():
         for email in generated:
             f.write(email + "\n")
 
-    # Move file to Download folder (Termux)
-    download_path = "/sdcard/Download/generated_emails.txt"
+    download_path = "/sdcard/Download/KyawMinTun_Gmail.txt"
 
     try:
         os.system(f"cp {output_file} {download_path}")
